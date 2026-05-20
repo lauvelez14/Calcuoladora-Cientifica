@@ -1,0 +1,37 @@
+@import "https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css";
+
+*{
+margin:0;
+padding:0;
+}
+
+.calculadora{
+display:block;
+margin:auto;
+margin-top:100px;
+padding:20px;
+background:#2c2c2c;
+width:340px;
+border-radius:10px;
+}
+
+.calculadora td button{
+display:block;
+width:70px;
+height:70px;
+font-size:25px;
+margin:2px;
+}
+
+#resultado{
+width:300px;
+height:80px;
+background:white;
+text-align:right;
+padding-right:10px;
+font-size:30px;
+line-height:80px;
+border-radius:10px;
+margin-bottom:20px;
+overflow:hidden;
+}
